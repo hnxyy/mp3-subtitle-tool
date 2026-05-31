@@ -1,0 +1,1 @@
+mp3-subtitle-tool-cli.exe --mp3 "天地龙鳞.mp3"  --cover "天地龙鳞.png" --lrc "天地龙鳞.lrc" --title "天地龙鳞" --artist "元哥二号" --lyricist "方文山" --composer "王力宏" --theme cyberpunk --output "天地龙鳞mp4" --fps 30 --workers 12
